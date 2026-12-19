@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#101925"/>
+<g font-family="Arial, sans-serif">
+<path d="M48 56h58" stroke="#60e3cc" stroke-width="6"/>
+<text x="129" y="66" fill="#60e3cc" font-size="30">OCaml  /  Frama-C</text>
+<text x="46" y="158" fill="#f4f8ff" font-weight="700" font-size="68">Static Analysis</text></g>
+<rect x="46" y="197" width="708" height="211" rx="14" fill="#1c2a3c"/>
+<g font-family="monospace" font-size="36" xml:space="preserve">
+<text x="82" y="255" fill="white">int *q = p;</text>
+<path d="M82 278H718" stroke="#475469"/>
+<text x="82" y="329" fill="#60e3cc">p   1  →  0</text>
+<text x="82" y="379" fill="#60e3cc">q   –  →  1</text></g></svg>

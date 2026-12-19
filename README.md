@@ -11,6 +11,12 @@
 | [<img src="https://i.ytimg.com/vi/eXOJAWsn-mM/maxresdefault.jpg" alt="PulseBoardのデモ" width="400">](https://youtu.be/eXOJAWsn-mM) | [<img src="media/editor.jpg" alt="音声の分割と速度変更の画面" width="400">](editor/) |
 | [YouTubeで見る](https://youtu.be/eXOJAWsn-mM) | [実装例を見る](editor/) |
 
+## [MiniML インタプリタ ｜ Rust](miniml/)
+
+大学の演習に関連して、再帰関数やリストを扱うML系言語の処理系をRustで実装しました。単一化とlet多相による型推論に対応しています。
+
+[実行例](miniml/examples/sum.rs) · [型推論](miniml/src/infer.rs) · [評価器](miniml/src/eval.rs) · [テスト](miniml/tests/demo.rs)
+
 ## Vulkan 3D ｜ C++・GLSL
 
 金属度と粗さで光の反射を表現。HDR描画にブルームとトーンマッピングを組み合わせました。

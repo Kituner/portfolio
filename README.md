@@ -2,7 +2,7 @@
 
 | Chaos Particles for URP | Vulkan 3D |
 | :---: | :---: |
-| [<img src="media/particles.jpg" alt="Chaos Particlesの公式サイト" width="400">](https://kituner.github.io/kitunerer.github.io/chaos/) | [<img src="https://i.ytimg.com/vi/hP2qf2B--tw/maxresdefault.jpg" alt="Vulkan 3Dのデモ" width="400">](https://youtu.be/hP2qf2B--tw) |
+| [<img src="media/chaos-cover.png" alt="Chaos Particlesの公式サイト" width="400">](https://kituner.github.io/kitunerer.github.io/chaos/) | [<img src="https://i.ytimg.com/vi/hP2qf2B--tw/maxresdefault.jpg" alt="Vulkan 3Dのデモ" width="400">](https://youtu.be/hP2qf2B--tw) |
 | [公式サイト](https://kituner.github.io/kitunerer.github.io/chaos/) · [互換性テスト](chaos/Compatibility.md) | [YouTubeで見る](https://youtu.be/hP2qf2B--tw) |
 | **KINETIC DEBT** | **Bevy Patterns** |
 | [<img src="media/game.jpg" alt="KINETIC DEBTの紹介動画" width="400">](media/KINETIC_DEBT.mp4) | [<img src="https://i.ytimg.com/vi/AhknW4ErM0Q/maxresdefault.jpg" alt="Bevy Patternsのデモ" width="400">](https://youtu.be/AhknW4ErM0Q) |
